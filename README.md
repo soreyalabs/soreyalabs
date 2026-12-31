@@ -8,6 +8,12 @@
   <a href="https://x.com/soreyarun"><img src="https://img.shields.io/badge/X-@soreyarun-F5F5F5?style=flat-square&labelColor=171717" alt="X: @soreyarun"></a>
 </p>
 
+**$SORE contract address on X Layer**
+
+```
+0xBE8BD43cF1258C0Eb0fFB162c68c2De209434d9f
+```
+
 SOREYA rents real GPUs, runs AI models and reads X Layer, paid from one USDC balance. This account holds the application and the parts of it that work on their own.
 
 ## Repositories
